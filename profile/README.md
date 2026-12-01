@@ -14,7 +14,7 @@
   <img src="assets/orbi-shelf.webp" alt="Orbi, the Odd Orbit mascot, sitting on a violet shelf of five boxed software releases and waving." width="100%">
 </p>
 
-Hi, we're Odd Orbit. We build things like an audiobook player for the TV and the sofa, a text-adventure engine with a block editor, a Sudoku for your terminal, an e-paper display for a Raspberry Pi, and a website a residents' committee can run without a developer. Each one goes from first commit to release with tests, docs and CI.
+Hi, we're Odd Orbit. We build things like an audiobook player and a home screen for LG TVs, a text-adventure engine with a block editor, a Sudoku for your terminal, an e-paper display for a Raspberry Pi, and a website a residents' committee can run without a developer. Each one goes from first commit to release with tests, docs and CI.
 
 ## On the shelf
 
@@ -23,7 +23,8 @@ Hi, we're Odd Orbit. We build things like an audiobook player for the TV and the
 | 🌙 | **[Luna Engine](https://github.com/Odd-Orbit-Software/luna-engine)** | Build parser-driven text adventures with drag-and-drop blocks, then play them in a terminal. Rust engine, Blockly editor. [Docs](https://odd-orbit-software.github.io/luna-engine/) · [Download](https://github.com/Odd-Orbit-Software/luna-engine/releases/latest) | Released, 1.0.1 |
 | 🎧 | **[Vox Folio](https://github.com/Odd-Orbit-Software/Vox-Folio)** | Your Audiobookshelf library on an LG webOS TV, made for the remote and the sofa. Chapters, bookmarks, sleep timer, profiles. [Docs](https://odd-orbit-software.github.io/Vox-Folio/) · [Download](https://github.com/Odd-Orbit-Software/Vox-Folio/releases/latest) | Released, 0.12.0 |
 | 🔢 | **[Sudoku](https://github.com/Odd-Orbit-Software/sudoku-term)** | Sudoku in your terminal, with four difficulties, pencil notes, hints, undo and a save after every move. Written in Go. [Download](https://github.com/Odd-Orbit-Software/sudoku-term/releases/latest) | Released, 1.0.0 |
-| 🗞️ | **[Paperphase](https://github.com/Odd-Orbit-Software/Paperphase)** | A calm e-paper information display for the Raspberry Pi: weather, calendars and the next Luas. Rust service, WebAssembly plugins, browser layout editor. | In progress, 0.1.0 |
+| 🗞️ | **[Paperphase](https://github.com/Odd-Orbit-Software/Paperphase)** | An e-paper information display for the Raspberry Pi that you extend with your own plugins. Write one in Rust, publish it on GitHub and install it from the browser editor. [Docs](https://odd-orbit-software.github.io/Paperphase/) · [Download](https://github.com/Odd-Orbit-Software/Paperphase/releases/tag/v1.0.0) | Released, 1.0.0 |
+| 🪐 | **[Polaris](https://github.com/Odd-Orbit-Software/Polaris)** | A home screen for rooted LG webOS TVs. It shows what you're watching, reading and listening to from your own Jellyfin, Audiobookshelf and Navidrome servers, with Orbi sitting on a planet in the corner. Plain JavaScript with a small Node helper. | In progress, 0.1.0 |
 | 🏡 | **[Drynam Hall Connect](https://drynamhall.ie)** | The website and admin system we built for the Drynam Hall Residents' Association. The committee runs it themselves. React, FastAPI, Docker. | Live (client build) |
 
 Each project has its own repo, docs and releases. The [site](https://oddorbit.software) has a page for every one, with screenshots.
